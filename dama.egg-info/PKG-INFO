@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: dama
+Version: 0.1.0
+Summary: 图片自动化脱敏工具
+Requires-Python: >=3.8
+Requires-Dist: opencv-python>=4.8.0
+Requires-Dist: Pillow>=10.0.0
+Requires-Dist: typer>=0.9.0
+Requires-Dist: pyzbar>=0.1.9
+Requires-Dist: numpy>=1.24.0
